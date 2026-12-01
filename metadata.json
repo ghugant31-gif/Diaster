@@ -1,0 +1,6 @@
+{
+  "name": "DisasterX",
+  "description": "AI-Powered Disaster Assessment & Emergency Response System using satellite imagery, drone footage, multi-agent reasoning, and geospatial intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
